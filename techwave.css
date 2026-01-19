@@ -1,0 +1,29 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    background-color: #1A103A;
+    color: white;
+}
+
+.btn{
+    border: 1px solid;
+    border-radius: 10px;
+    padding: 10px 5px;
+    font-size: 1.5rem;
+    font-weight: 700;
+}
+.nabBar{
+    width: 70%;
+    max-width: 1280px;
+    margin: 0 auto;
+
+}
+.menuBar{
+    display: flex;
+}
+section{
+    background-image: url(./assets/hero-bg.png);
+    background-repeat: no-repeat;
+    min-height: 300px;
+}
